@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">goggi.</title>
+  <desc id="desc">A dark project index header with a violet-to-mint geometric mark.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1b1535"/>
+      <stop offset="1" stop-color="#0c111e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ad97ff"/>
+      <stop offset="1" stop-color="#8eebcb"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#b8a8ec" stroke-opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="280" fill="url(#background)"/>
+    <rect x="528" width="432" height="280" fill="url(#grid)"/>
+    <path d="M0 235H960M528 0V280" stroke="#514867" stroke-opacity=".65"/>
+    <path d="M48 235h104" stroke="#8eebcb" stroke-width="2"/>
+    <circle cx="54" cy="50" r="5" fill="#8eebcb"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="73" y="56" fill="#c5b9ed" font-size="16" letter-spacing="3">PROJECT INDEX</text>
+      <text x="48" y="171" fill="#f5f1ff" font-size="106" font-weight="700" letter-spacing="-7">goggi<tspan fill="#8eebcb">.</tspan></text>
+      <text x="48" y="261" fill="#c5b9ed" font-size="15" letter-spacing="2">GITHUB / @GOGGI22</text>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M744 31l112 57v91l-112 56-112-56V88z" fill="#171b32" stroke="#655c86" stroke-width="1.5"/>
+      <path d="M744 52l91 46v70l-91 46-91-46V98z" stroke="#51496f" stroke-width="1.5"/>
+      <path d="M744 99l-42 30 42 30 42-30zM716 159l28 20 28-20" stroke="url(#accent)" stroke-width="5"/>
+      <path d="M614 56h24m-12-12v24m222 125h24m-12-12v24" stroke="#a995f7" stroke-opacity=".8"/>
+      <circle cx="835" cy="98" r="4" fill="#8eebcb"/>
+      <circle cx="653" cy="168" r="4" fill="#ad97ff"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="279" rx="23.5" fill="none" stroke="#625581"/>
+</svg>
