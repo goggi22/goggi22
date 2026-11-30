@@ -1,21 +1,23 @@
-### привет, я goggi 👋
+<img src="assets/profile-banner.svg" alt="goggi22 — Project Index" width="960">
 
-пишу на python и js — парсеры, api, telegram-боты, инструменты для игр.
+# Привет, я goggi 👋
 
----
+Пишу на **Python** и **JavaScript**. Делаю API, Telegram-ботов, десктопные утилиты и инструменты для игр.
 
-### проекты
+## Расписание РИ АлтГУ
 
-| | проект | что это |
-|---|---|---|
-| 🐍 | [**asu-rub-api**](https://github.com/goggi22/asu-rub-api) | JSON API расписания РИ АлтГУ — парсер rb.asu.ru на чистом python |
-| 🤖 | [**asu-rub-bot**](https://github.com/goggi22/asu-rub-bot) | telegram-бот расписания на Telegram Serverless — rich-таблицы, напоминания |
-| 🎵 | [**music-rpc**](https://github.com/goggi22/music-rpc) | discord rich presence для музыки из telegram, как в spotify |
+Два проекта для одного расписания: API превращает страницы института в JSON, а бот показывает пары и присылает напоминания.
 
----
+- **[asu-rub-api](https://github.com/goggi22/asu-rub-api)** — неофициальное API расписания на чистом Python, без внешних зависимостей.
+- **[asu-rub-bot](https://github.com/goggi22/asu-rub-bot)** — расписание группы в Telegram: интерактивные таблицы и напоминания о парах.
 
-<p>
-<img src="https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
-<img src="https://img.shields.io/badge/javascript-%23323330?style=flat-square&logo=javascript&logoColor=%23F7DF1E" />
-<img src="https://img.shields.io/badge/telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" />
-</p>
+## Другие проекты
+
+| Проект | Что делает |
+| :-- | :-- |
+| **[Litematica MCP](https://github.com/goggi22/litematica-mcp)** | Читает, создаёт и редактирует схемы Minecraft в формате `.litematic`. |
+| **[Scyrox Hub](https://github.com/goggi22/scyrox-hub)** | Десктопное приложение на Electron для настройки мышей Scyrox через WebHID. |
+| **[Music RPC](https://github.com/goggi22/music-rpc)** | Показывает треки из Spotify, SoundCloud и Telegram в статусе Discord. |
+| **[Arizona Launcher для Linux](https://github.com/goggi22/ArizonaLauncher-linux)** | Порт лаунчера Arizona RP на Tauri 2; игра запускается через Wine. |
+
+[Все репозитории →](https://github.com/goggi22?tab=repositories)
