@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
   <title id="title">goggi.</title>
-  <desc id="desc">A dark project index header with a violet-to-mint geometric mark.</desc>
+  <desc id="desc">A dark project index header with a combined Python and JavaScript emblem.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#1b1535"/>
@@ -26,13 +26,19 @@
       <text x="48" y="171" fill="#f5f1ff" font-size="106" font-weight="700" letter-spacing="-7">goggi<tspan fill="#8eebcb">.</tspan></text>
       <text x="48" y="261" fill="#c5b9ed" font-size="15" letter-spacing="2">GITHUB / @GOGGI22</text>
     </g>
-    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M744 31l112 57v91l-112 56-112-56V88z" fill="#171b32" stroke="#655c86" stroke-width="1.5"/>
-      <path d="M744 52l91 46v70l-91 46-91-46V98z" stroke="#51496f" stroke-width="1.5"/>
-      <path d="M744 99l-42 30 42 30 42-30zM716 159l28 20 28-20" stroke="url(#accent)" stroke-width="5"/>
-      <path d="M614 56h24m-12-12v24m222 125h24m-12-12v24" stroke="#a995f7" stroke-opacity=".8"/>
-      <circle cx="835" cy="98" r="4" fill="#8eebcb"/>
-      <circle cx="653" cy="168" r="4" fill="#ad97ff"/>
+    <g>
+      <rect x="628" y="36" width="232" height="184" rx="22" fill="#15182d" stroke="#625581"/>
+      <path d="M644 71V60a8 8 0 0 1 8-8h11m162 152h11a8 8 0 0 0 8-8v-11" fill="none" stroke="#8d7cc0" stroke-linecap="round"/>
+      <g transform="translate(655 60)">
+        <!-- The JavaScript tile intersects the lower Python silhouette. -->
+        <path d="M55 0h26a17 17 0 0 1 17 17v26a17 17 0 0 1-17 17H48a18 18 0 0 0-18 18v9H17A17 17 0 0 1 0 70V51a17 17 0 0 1 17-17h55v-6H38V17A17 17 0 0 1 55 0Z" fill="url(#accent)"/>
+        <path d="M50 67h33a22 22 0 0 0 22-22V33h13a17 17 0 0 1 17 17v19a17 17 0 0 1-17 17H63v6h34v11a17 17 0 0 1-17 17H55a17 17 0 0 1-17-17V79a12 12 0 0 1 12-12Z" fill="#8eebcb"/>
+        <circle cx="54" cy="15" r="4.5" fill="#15182d"/>
+        <circle cx="81" cy="105" r="4.5" fill="#15182d"/>
+        <rect x="109" y="43" width="68" height="68" rx="9" fill="#f9e399" stroke="#15182d" stroke-width="3"/>
+        <path d="M135 76v16a6 6 0 0 1-12 0m39-13c-2-2-5-3-8-3-4 0-7 2-7 5 0 3 3 5 7 6 5 1 8 3 8 6 0 4-4 6-8 6-4 0-7-1-9-3" fill="none" stroke="#211b2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="744" y="204" text-anchor="middle" fill="#c5b9ed" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">PYTHON × JAVASCRIPT</text>
     </g>
   </g>
   <rect x=".5" y=".5" width="959" height="279" rx="23.5" fill="none" stroke="#625581"/>
