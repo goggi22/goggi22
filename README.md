@@ -18,6 +18,6 @@
 | **[Litematica MCP](https://github.com/goggi22/litematica-mcp)** | Читает, создаёт и редактирует схемы Minecraft в формате `.litematic`. |
 | **[Scyrox Hub](https://github.com/goggi22/scyrox-hub)** | Десктопное приложение на Electron для настройки мышей Scyrox через WebHID. |
 | **[Music RPC](https://github.com/goggi22/music-rpc)** | Показывает треки из Spotify, SoundCloud и Telegram в статусе Discord. |
-| **[Arizona Launcher для Linux](https://github.com/goggi22/ArizonaLauncher-linux)** | Порт лаунчера Arizona RP на Tauri 2; игра запускается через Wine. |
+| **[Potassium Hub](https://github.com/goggi22/potassium-hub)** | Набор скриптов на Luau для Roblox с интерфейсом в стиле Material Design 3. |
 
 [Все репозитории →](https://github.com/goggi22?tab=repositories)
